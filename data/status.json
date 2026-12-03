@@ -7,9 +7,11 @@
    "first": null,
    "last": null,
    "added": 0,
-   "updated": "2026-12-03T14:07+05:30",
-   "error": "BSE returned no data this run",
-   "big_moves": []
+   "updated": "2026-12-03T14:30+05:30",
+   "error": "BSE returned no closes this run",
+   "big_moves": [],
+   "method": null,
+   "code": "BSE500"
   },
   "BSE100": {
    "name": "BSE 100",
@@ -18,9 +20,11 @@
    "first": null,
    "last": null,
    "added": 0,
-   "updated": "2026-12-03T14:07+05:30",
-   "error": "BSE returned no data this run",
-   "big_moves": []
+   "updated": "2026-12-03T14:30+05:30",
+   "error": "BSE returned no closes this run",
+   "big_moves": [],
+   "method": null,
+   "code": "BSE100"
   },
   "BSE150MIDCAP": {
    "name": "BSE 150 MidCap Index",
@@ -29,9 +33,11 @@
    "first": null,
    "last": null,
    "added": 0,
-   "updated": "2026-12-03T14:07+05:30",
-   "error": "BSE returned no data this run",
-   "big_moves": []
+   "updated": "2026-12-03T14:30+05:30",
+   "error": "BSE returned no closes this run",
+   "big_moves": [],
+   "method": null,
+   "code": "SPB15MIP"
   },
   "BSE250SMALLCAP": {
    "name": "BSE 250 SmallCap Index",
@@ -40,9 +46,11 @@
    "first": null,
    "last": null,
    "added": 0,
-   "updated": "2026-12-03T14:07+05:30",
-   "error": "BSE returned no data this run",
-   "big_moves": []
+   "updated": "2026-12-03T14:30+05:30",
+   "error": "BSE returned no closes this run",
+   "big_moves": [],
+   "method": null,
+   "code": "SPB25SIP"
   },
   "BSEFINSERV": {
    "name": "BSE Financial Services",
@@ -51,32 +59,91 @@
    "first": null,
    "last": null,
    "added": 0,
-   "updated": "2026-12-03T14:07+05:30",
-   "error": "BSE returned no data this run",
-   "big_moves": []
+   "updated": "2026-12-03T14:30+05:30",
+   "error": "BSE returned no closes this run",
+   "big_moves": [],
+   "method": null,
+   "code": "SPBSFIIP"
   }
  },
- "updated": "2026-12-03T14:07+05:30",
+ "updated": "2026-12-03T14:30+05:30",
  "log": [
-  "BSE index list: 332 names",
-  "BSE500: nothing under the name \"BSE 500\"",
-  "BSE500: nothing under the name \"S&P BSE 500\"",
-  "BSE500: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
-  "BSE100: nothing under the name \"BSE 100\"",
-  "BSE100: nothing under the name \"S&P BSE 100\"",
-  "BSE100: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
-  "BSE150MIDCAP: nothing under the name \"BSE 150 MidCap Index\"",
-  "BSE150MIDCAP: nothing under the name \"BSE 150 MidCap\"",
-  "BSE150MIDCAP: nothing under the name \"S&P BSE 150 MidCap Index\"",
-  "BSE150MIDCAP: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
-  "BSE250SMALLCAP: nothing under the name \"BSE 250 SmallCap Index\"",
-  "BSE250SMALLCAP: nothing under the name \"BSE 250 SmallCap\"",
-  "BSE250SMALLCAP: nothing under the name \"S&P BSE 250 SmallCap Index\"",
-  "BSE250SMALLCAP: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
-  "BSEFINSERV: nothing under the name \"BSE Financial Services\"",
-  "BSEFINSERV: nothing under the name \"S&P BSE Financial Services\"",
-  "BSEFINSERV: nothing under the name \"BSE Finance\"",
-  "BSEFINSERV: nothing under the name \"S&P BSE Finance\"",
-  "BSEFINSERV: 0 days, None to None, 0 new, ERROR BSE returned no data this run"
- ]
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=BSE500&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=BSE500&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=BSE500&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=BSE500&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=BSE500&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=BSE500&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=BSE500&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=BSE500&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=BSE500&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "BSE500: 0 days, None to None, 0 new (BSE returned no closes this run)",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=BSE100&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=BSE100&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=BSE100&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=BSE100&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=BSE100&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=BSE100&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=BSE100&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=BSE100&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=BSE100&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "BSE100: 0 days, None to None, 0 new (BSE returned no closes this run)",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPB15MIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPB15MIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPB15MIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPB15MIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPB15MIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPB15MIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPB15MIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPB15MIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPB15MIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "BSE150MIDCAP: 0 days, None to None, 0 new (BSE returned no closes this run)",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPB25SIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPB25SIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPB25SIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPB25SIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPB25SIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPB25SIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPB25SIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPB25SIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPB25SIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "BSE250SMALLCAP: 0 days, None to None, 0 new (BSE returned no closes this run)",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPBSFIIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPBSFIIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDailyPAR/w?fmdt=19%2F10%2F2026&index=SPBSFIIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPBSFIIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPBSFIIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/IndexArchDaily/w?fmdt=19%2F10%2F2026&index=SPBSFIIP&period=D&todt=03%2F12%2F2026",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPBSFIIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPBSFIIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "  HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/ProduceCSVForDate/w?strIndex=SPBSFIIP&dtFromDate=19%2F10%2F2026&dtToDate=03%2F12%2F2026&period=D",
+  "BSEFINSERV: 0 days, None to None, 0 new (BSE returned no closes this run)"
+ ],
+ "diag": {
+  "BSE500": [
+   "IndexArchDailyPAR BSE500 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "IndexArchDaily BSE500 2026-10-19..2026-12-03: HTTP 403 text/html 419 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "ProduceCSVForDate BSE500 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api"
+  ],
+  "BSE100": [
+   "IndexArchDailyPAR BSE100 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "IndexArchDaily BSE100 2026-10-19..2026-12-03: HTTP 403 text/html 419 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "ProduceCSVForDate BSE100 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api"
+  ],
+  "BSE150MIDCAP": [
+   "IndexArchDailyPAR SPB15MIP 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "IndexArchDaily SPB15MIP 2026-10-19..2026-12-03: HTTP 403 text/html 419 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "ProduceCSVForDate SPB15MIP 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api"
+  ],
+  "BSE250SMALLCAP": [
+   "IndexArchDailyPAR SPB25SIP 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "IndexArchDaily SPB25SIP 2026-10-19..2026-12-03: HTTP 403 text/html 419 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "ProduceCSVForDate SPB25SIP 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api"
+  ],
+  "BSEFINSERV": [
+   "IndexArchDailyPAR SPBSFIIP 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "IndexArchDaily SPBSFIIP 2026-10-19..2026-12-03: HTTP 403 text/html 419 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api",
+   "ProduceCSVForDate SPBSFIIP 2026-10-19..2026-12-03: HTTP 403 text/html 422 bytes: <HTML><HEAD> | <TITLE>Access Denied</TITLE> | </HEAD><BODY> | <H1>Access Denied</H1> |   | You don't have permission to access \"http&#58;&#47;&#47;api"
+  ]
+ }
 }
