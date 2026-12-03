@@ -1,0 +1,82 @@
+{
+ "indices": {
+  "BSE500": {
+   "name": "BSE 500",
+   "bse_name": null,
+   "rows": 0,
+   "first": null,
+   "last": null,
+   "added": 0,
+   "updated": "2026-12-03T14:07+05:30",
+   "error": "BSE returned no data this run",
+   "big_moves": []
+  },
+  "BSE100": {
+   "name": "BSE 100",
+   "bse_name": null,
+   "rows": 0,
+   "first": null,
+   "last": null,
+   "added": 0,
+   "updated": "2026-12-03T14:07+05:30",
+   "error": "BSE returned no data this run",
+   "big_moves": []
+  },
+  "BSE150MIDCAP": {
+   "name": "BSE 150 MidCap Index",
+   "bse_name": null,
+   "rows": 0,
+   "first": null,
+   "last": null,
+   "added": 0,
+   "updated": "2026-12-03T14:07+05:30",
+   "error": "BSE returned no data this run",
+   "big_moves": []
+  },
+  "BSE250SMALLCAP": {
+   "name": "BSE 250 SmallCap Index",
+   "bse_name": null,
+   "rows": 0,
+   "first": null,
+   "last": null,
+   "added": 0,
+   "updated": "2026-12-03T14:07+05:30",
+   "error": "BSE returned no data this run",
+   "big_moves": []
+  },
+  "BSEFINSERV": {
+   "name": "BSE Financial Services",
+   "bse_name": null,
+   "rows": 0,
+   "first": null,
+   "last": null,
+   "added": 0,
+   "updated": "2026-12-03T14:07+05:30",
+   "error": "BSE returned no data this run",
+   "big_moves": []
+  }
+ },
+ "updated": "2026-12-03T14:07+05:30",
+ "log": [
+  "BSE index list: 332 names",
+  "BSE500: nothing under the name \"BSE 500\"",
+  "BSE500: nothing under the name \"S&P BSE 500\"",
+  "BSE500: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
+  "BSE100: nothing under the name \"BSE 100\"",
+  "BSE100: nothing under the name \"S&P BSE 100\"",
+  "BSE100: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
+  "BSE150MIDCAP: nothing under the name \"BSE 150 MidCap Index\"",
+  "BSE150MIDCAP: nothing under the name \"BSE 150 MidCap\"",
+  "BSE150MIDCAP: nothing under the name \"S&P BSE 150 MidCap Index\"",
+  "BSE150MIDCAP: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
+  "BSE250SMALLCAP: nothing under the name \"BSE 250 SmallCap Index\"",
+  "BSE250SMALLCAP: nothing under the name \"BSE 250 SmallCap\"",
+  "BSE250SMALLCAP: nothing under the name \"S&P BSE 250 SmallCap Index\"",
+  "BSE250SMALLCAP: 0 days, None to None, 0 new, ERROR BSE returned no data this run",
+  "BSEFINSERV: nothing under the name \"BSE Financial Services\"",
+  "BSEFINSERV: nothing under the name \"S&P BSE Financial Services\"",
+  "BSEFINSERV: nothing under the name \"BSE Finance\"",
+  "BSEFINSERV: nothing under the name \"S&P BSE Finance\"",
+  "BSEFINSERV: 0 days, None to None, 0 new, ERROR BSE returned no data this run"
+ ]
+}
